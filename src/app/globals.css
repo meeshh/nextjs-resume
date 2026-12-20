@@ -5,9 +5,9 @@
 @custom-variant hocus (&:hover, &:focus);
 
 @theme inline {
-  --font-sans: var(--font-albert);
-  --font-display: var(--font-fraunces);
-  --font-mono: var(--font-jetbrains-mono);
+  --font-sans: var(--font-plex-sans);
+  --font-display: var(--font-source-serif);
+  --font-mono: var(--font-plex-mono);
 }
 
 @utility container {
@@ -61,7 +61,7 @@
     @apply rounded-md bg-neutral-1 px-2 font-mono font-medium;
   }
   .prose ul {
-    @apply mt-3 list-disc pl-5 marker:text-accent-9;
+    @apply mt-3 list-disc pl-5 marker:text-neutral-8;
   }
   .prose li {
     @apply my-1.5 pl-1;

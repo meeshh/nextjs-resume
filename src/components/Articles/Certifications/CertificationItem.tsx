@@ -24,7 +24,7 @@ const CertificationItem: React.FC<Certification> = ({
             certification
           )}
         </Heading>
-        <p className="shrink-0 text-sm font-medium text-accent-11">{issuer}</p>
+        <p className="shrink-0 text-sm text-neutral-11">{issuer}</p>
       </div>
       {secret && credentialId && (
         <p className="mt-2 text-xs text-neutral-11">

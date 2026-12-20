@@ -7,8 +7,8 @@ import {
 } from '../types/Config';
 
 const config: ResumeConfig = {
-  accentColor: AccentColors.Iris,
-  neutralColor: NeutralColors.Slate,
+  accentColor: AccentColors.Jade,
+  neutralColor: NeutralColors.Sage,
   appTheme: ThemeSetting.Dark,
   imageTheme: Theme.Light,
   pdfTheme: Theme.Light,

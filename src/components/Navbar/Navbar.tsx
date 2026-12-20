@@ -26,7 +26,7 @@ const Navbar: React.FC<NavbarProps> = ({ secret }) => {
           href="#home"
           className="shrink-0 rounded-full text-neutral-12 no-underline max-[400px]:hidden"
         >
-          <Logo className="h-9 w-9" ringWidth={3} />
+          <Logo className="h-11 w-11" />
           <span className="sr-only">{fullName}, back to top</span>
         </a>
 

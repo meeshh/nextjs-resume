@@ -14,21 +14,21 @@ const ProfessionalItem: React.FC<ProfessionalExperience> = ({
   connectTop,
 }) => {
   return (
-    <li className="group relative pb-10 last:pb-0">
-      {/* rail down to the next (older) role: accent within one company, fading out after the first job */}
+    <li className="group relative pb-12 last:pb-0">
+      {/* rail down to the next (older) role: brighter within one company, fading out after the first job */}
       <span
         aria-hidden
         className={twMerge(
-          'absolute top-3 -bottom-3 -left-[19px] w-0.5 bg-neutral-6 group-last:bottom-0 group-last:bg-transparent group-last:bg-linear-to-b group-last:from-neutral-6',
-          connectBottom && 'bg-accent-9',
+          'absolute top-3 -bottom-3 -left-[19px] w-px bg-neutral-6 group-last:bottom-0 group-last:bg-transparent group-last:bg-linear-to-b group-last:from-neutral-6',
+          connectBottom && 'bg-neutral-9',
         )}
       />
       <span
         aria-hidden
         className={twMerge(
-          'absolute top-1.5 -left-6 h-3 w-3 rounded-full border-2 border-neutral-8 bg-neutral-1',
-          (connectTop || connectBottom) && 'border-accent-9',
-          !endDate && 'border-accent-9 bg-accent-9 ring-4 ring-accent-4',
+          'absolute top-[7px] -left-6 h-[11px] w-[11px] rounded-full border border-neutral-8 bg-neutral-1',
+          (connectTop || connectBottom) && 'border-neutral-10',
+          !endDate && 'border-accent-9 bg-accent-9',
         )}
       />
       <article>
@@ -40,7 +40,7 @@ const ProfessionalItem: React.FC<ProfessionalExperience> = ({
             {startDate} – {endDate || 'Present'}
           </p>
         </div>
-        <p className="mt-1 text-sm font-medium text-accent-11">
+        <p className="mt-1 text-sm font-medium text-neutral-12">
           {organization}
           {location && (
             <span className="font-normal text-neutral-11"> · {location}</span>
