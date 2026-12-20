@@ -1,7 +1,7 @@
 import resumeConfig from 'edit-me/config/resumeConfig';
 import { ImageResponse } from 'next/og';
-import { LETTERS_PATH, RING } from 'src/components/Logo/mark';
-import { getAccentColor, getNeutralColor } from 'src/helpers/colors';
+import { LETTER_WEIGHT, LETTERS_PATH } from 'src/components/Logo/mark';
+import { getNeutralColor } from 'src/helpers/colors';
 import { fullName } from 'src/helpers/utils';
 
 const theme = resumeConfig.imageTheme;
@@ -28,13 +28,13 @@ export default async function og() {
         width={140}
         height={140}
       >
-        <circle
-          {...RING}
-          fill="none"
-          stroke={getAccentColor(9, theme)}
-          strokeWidth={1.5}
+        <path
+          d={LETTERS_PATH}
+          fill={getNeutralColor(12, theme)}
+          stroke={getNeutralColor(12, theme)}
+          strokeWidth={LETTER_WEIGHT.large}
+          strokeLinejoin="round"
         />
-        <path d={LETTERS_PATH} fill={getNeutralColor(12, theme)} />
       </svg>
       <div tw="mt-12 text-8xl" style={{ fontWeight: 700 }}>
         {fullName}
