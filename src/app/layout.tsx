@@ -3,7 +3,7 @@ import '@fortawesome/fontawesome-svg-core/styles.css';
 import { personal } from '@content';
 import { GoogleAnalytics } from '@next/third-parties/google';
 import { Metadata, Viewport } from 'next';
-import { Albert_Sans, Fraunces, JetBrains_Mono } from 'next/font/google';
+import { IBM_Plex_Mono, IBM_Plex_Sans, Source_Serif_4 } from 'next/font/google';
 import { PropsWithChildren } from 'react';
 import { getAccentColor } from 'src/helpers/colors';
 import { siteURL } from 'src/helpers/env';
@@ -16,23 +16,26 @@ import './globals.css';
 // the stylesheet is imported above, so don't let Font Awesome inject it at runtime
 config.autoAddCss = false;
 
-const albert = Albert_Sans({
+// body: a sober grotesque made for technical documents
+const plexSans = IBM_Plex_Sans({
   display: 'swap',
-  subsets: ['latin'],
-  variable: '--font-albert',
+  subsets: ['latin', 'latin-ext'],
+  variable: '--font-plex-sans',
 });
 
-const fraunces = Fraunces({
+// headings: a book serif with optical sizes, so the name can be set large
+const sourceSerif = Source_Serif_4({
   axes: ['opsz'],
   display: 'swap',
-  subsets: ['latin'],
-  variable: '--font-fraunces',
+  subsets: ['latin', 'latin-ext'],
+  variable: '--font-source-serif',
 });
 
-const jetBrainsMono = JetBrains_Mono({
+const plexMono = IBM_Plex_Mono({
   display: 'swap',
   subsets: ['latin'],
-  variable: '--font-jetbrains-mono',
+  variable: '--font-plex-mono',
+  weight: ['400', '500'],
 });
 
 const siteName = `${fullName} Professional Résumé`;
@@ -89,9 +92,9 @@ export default function RootLayout({ children }: PropsWithChildren) {
     <html
       lang="en"
       className={twMerge(
-        albert.variable,
-        fraunces.variable,
-        jetBrainsMono.variable,
+        plexSans.variable,
+        sourceSerif.variable,
+        plexMono.variable,
         resumeConfig.appTheme === ThemeSetting.Dark && 'dark',
       )}
     >

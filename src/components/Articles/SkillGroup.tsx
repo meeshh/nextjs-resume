@@ -7,9 +7,9 @@ export const SkillGroup: React.FC<PropsWithChildren<{ title: string }>> = ({
   title,
 }) => (
   <div>
-    <Heading level={3} size={5} className="text-neutral-11">
+    <Heading level={3} size={5}>
       {title}
     </Heading>
-    <div className="mt-5">{children}</div>
+    <div className="mt-4">{children}</div>
   </div>
 );

@@ -4,7 +4,7 @@ type TagProps = {
 
 const SingleTag: React.FC<TagProps> = ({ tag }) => {
   return (
-    <li className="rounded-full border border-accent-6 bg-accent-3 px-2.5 py-0.5 text-xs font-medium text-accent-11">
+    <li className="rounded-sm border border-neutral-6 px-2 py-0.5 text-xs font-medium text-neutral-11">
       {tag}
     </li>
   );

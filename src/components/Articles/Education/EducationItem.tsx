@@ -30,7 +30,7 @@ const EducationItem: React.FC<Education> = ({
         </p>
       </div>
 
-      <p className="mt-1 text-sm font-medium text-accent-11">
+      <p className="mt-1 text-sm font-medium text-neutral-11">
         {organizationUrl ? (
           <Link
             href={organizationUrl}
@@ -44,7 +44,7 @@ const EducationItem: React.FC<Education> = ({
         )}
       </p>
 
-      <Prose className="text-justify hyphens-auto" html={body.html} />
+      <Prose html={body.html} />
     </article>
   );
 };
